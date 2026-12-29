@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Docker Cloud Project by Mrwan — a Docker-based cloud hosting website deployed on Render with Nginx.">
+  <title>Docker Cloud Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="10" width="4" height="4" rx="1" fill="currentColor"/>
+          <rect x="8" y="10" width="4" height="4" rx="1" fill="currentColor"/>
+          <rect x="13" y="10" width="4" height="4" rx="1" fill="currentColor"/>
+          <rect x="8" y="5" width="4" height="4" rx="1" fill="currentColor"/>
+          <rect x="13" y="5" width="4" height="4" rx="1" fill="currentColor"/>
+          <path d="M2 15.5h19c-.6 3-2.8 5-6.5 5H8.5C5 20.5 3 18.5 2 15.5Z" fill="currentColor" opacity="0.85"/>
+        </svg>
+        <span>Docker Cloud Project</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#containers">Containers</a>
+        <a href="#project-info">Project Info</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">University Cloud Hosting Assignment &bull; Task 5</span>
+          <h1>Docker-Based Cloud Hosting on Render</h1>
+          <p class="hero-lead">
+            Welcome to <strong>Docker Cloud Project</strong>. This website is packaged inside a lightweight
+            Docker image with the Nginx web server and deployed as a real Docker container on Render&rsquo;s cloud platform.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/mrwan-pentest/render-docker-project" target="_blank" rel="noopener noreferrer">
+              View GitHub Repository
+            </a>
+            <a class="btn btn-secondary" href="#project-info">Project Details</a>
+          </div>
+          <ul class="hero-tags" aria-label="Technologies used">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Nginx</li>
+            <li>Docker</li>
+            <li>Render</li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-label="Docker workflow commands">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">Dockerfile &mdash; cloud-hosting-docker</span>
+            </div>
+            <pre class="terminal-body"><code><span class="cmd">FROM</span> nginx:alpine
+<span class="cmd">ENV</span> PORT=10000
+<span class="cmd">COPY</span> index.html /usr/share/nginx/html/
+<span class="cmd">COPY</span> style.css /usr/share/nginx/html/
+<span class="cmd">CMD</span> ["nginx", "-g", "daemon off;"]</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="containers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Containerization</span>
+          <h2>What Are Docker Containers?</h2>
+          <p>
+            Docker containers are lightweight, portable, and isolated environments that bundle an application together with
+            everything it needs to run &mdash; code, runtime, libraries, and web server configuration. Because the same container
+            image runs unchanged on a developer machine or in the cloud, hosting becomes consistent, fast, and reliable.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg>
+            </div>
+            <h3>Portable Image</h3>
+            <p>The HTML, CSS, Nginx configuration, and server runtime are built into one immutable Docker image that runs anywhere.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
+            </div>
+            <h3>Lightweight &amp; Fast</h3>
+            <p>Built on the official <code>nginx:alpine</code> base image, the container uses minimal resources and starts in seconds.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-3 6h6l-3-6Z"/><path d="m19 7-3 6h6l-3-6Z"/></svg>
+            </div>
+            <h3>Consistent Hosting</h3>
+            <p>Render builds the Dockerfile remotely and runs the container in an isolated environment, serving traffic on its assigned port.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-info" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Details</span>
+          <h2>Project Information</h2>
+          <p>Key details about this Docker-based cloud hosting deployment.</p>
+        </div>
+        <div class="info-panel">
+          <dl class="info-grid">
+            <div class="info-item">
+              <dt>Project Name</dt>
+              <dd>Docker Cloud Project</dd>
+            </div>
+            <div class="info-item">
+              <dt>Student Name</dt>
+              <dd>Mrwan</dd>
+            </div>
+            <div class="info-item">
+              <dt>Deployment Method</dt>
+              <dd>Docker Container (Web Service)</dd>
+            </div>
+            <div class="info-item">
+              <dt>Hosting Provider</dt>
+              <dd>Render</dd>
+            </div>
+            <div class="info-item">
+              <dt>Web Server &amp; Base Image</dt>
+              <dd>Nginx on <code>nginx:alpine</code></dd>
+            </div>
+            <div class="info-item">
+              <dt>Dockerfile Location</dt>
+              <dd>Repository root (<code>./Dockerfile</code>)</dd>
+            </div>
+            <div class="info-item">
+              <dt>GitHub Account</dt>
+              <dd><a href="https://github.com/mrwan-pentest" target="_blank" rel="noopener noreferrer">github.com/mrwan-pentest</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Source Repository</dt>
+              <dd><a href="https://github.com/mrwan-pentest/render-docker-project" target="_blank" rel="noopener noreferrer">mrwan-pentest/render-docker-project</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="status" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Operations</span>
+          <h2>Deployment Status</h2>
+        </div>
+        <div class="status-card">
+          <div class="status-main">
+            <span class="status-badge"><span class="pulse-dot"></span> Docker Service Live</span>
+            <h3>Containerized Nginx server running on Render</h3>
+            <p>
+              This page is being served by Nginx running inside a Docker container. The container listens on the port
+              provided by Render&rsquo;s <code>PORT</code> environment variable (defaulting to <code>10000</code>) and serves
+              static assets directly to visitors over HTTPS.
+            </p>
+          </div>
+          <ul class="status-checks">
+            <li><span class="check" aria-hidden="true">&#10003;</span> Docker image built from repository Dockerfile</li>
+            <li><span class="check" aria-hidden="true">&#10003;</span> Nginx configured for Render dynamic <code>PORT</code></li>
+            <li><span class="check" aria-hidden="true">&#10003;</span> Static HTML and CSS served successfully</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Docker Cloud Project</strong> &mdash; Developed by Mrwan</p>
+      <p>HTML &bull; CSS &bull; Nginx &bull; Docker &bull; Render</p>
+    </div>
+  </footer>
+</body>
+</html>
